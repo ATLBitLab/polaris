@@ -11,28 +11,28 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@marsidev/react-turnstile": "^1.5.2",
-    "@supabase/ssr": "^0.10.3",
+    "@marsidev/react-turnstile": "^1.5.5",
+    "@supabase/ssr": "^0.12.4",
     "@supabase/supabase-js": "^2.105.4",
     "d3-geo": "^3.1.1",
-    "lucide-react": "^1.14.0",
-    "next": "16.2.6",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
-    "tinfoil": "^1.1.4",
+    "lucide-react": "^1.28.0",
+    "next": "16.3.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "tinfoil": "^1.2.1",
     "topojson-client": "^3.1.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "@types/d3-geo": "^3.1.0",
+    "@types/d3-geo": "^3.1.1",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/topojson-client": "^3.1.5",
     "eslint": "^9",
-    "eslint-config-next": "16.2.6",
+    "eslint-config-next": "16.3.0",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vitest": "^4.1.5"
+    "vitest": "^4.1.10"
   }
 }
